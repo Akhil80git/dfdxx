@@ -1,0 +1,29 @@
+# Dependency folders (Sabse important - ise kabhi upload mat karein)
+node_modules/
+jspm_packages/
+
+# Environment variables (Sensitive data jaise DB password, API keys)
+.env
+.env.test
+.env.local
+.env.sample
+
+# Logs (Debug karne ke liye bani files)
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs/
+*.log
+
+# Editor specific files (Aapke VS Code ya OS ki settings)
+.vscode/
+.idea/
+.DS_Store
+thumbs.db
+
+# Build output (Agar aap TypeScript ya React use kar rahe hain)
+dist/
+build/
+
+# Testing
+coverage/
